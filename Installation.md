@@ -40,4 +40,4 @@ sw-bench allows you to store multiple profiles for benchmarking, so that you can
 php bin/sw-bench init -c my_site_50p_guests.json
 ```
 
-See Configuration on the various way to configure a benchmarking profile.
+See [Configuration](Configuration) on the various way to configure a benchmarking profile.
