@@ -39,3 +39,12 @@ A newly generated configuration file looks like this:
 }
 ```
 
+These are the configuration settings:
+
+| Setting | Description |
+| --- | --- |
+| scenario.title | The title is used in the generated HTML/PDF reports in large letters to describe what the scenario is about
+| scenario.description | The description can be used to explain in more detail how the scenario is setup, for example Shopware, configuration or hardware specific details are interesting here, so that readers of the report will know the context of the results.
+| scenario.duration | The duration of the load test is specified here, it is recommended to keep it at `60m` (60 minutes).
+| scenario.host | The HTTP domain of the Shopware 6 shop that is tested. This is required and used for accessing the shop during the benchmark.
+| scenario.concurrentThreads | Maximum number of potentially concurrent requests against the shop during the benchmark. The higher this number, the higher the number of requests/minute will be during the benchmark. There is no 1:1 relation between concurrent threads and resulting requests, since it depends on the share of different kinds of users as well. For a small shop 10-20 is good, for a medium sized shop 20-50 and for larger shops you need to experiement to arrive at a number that simulates your own traffic well.
