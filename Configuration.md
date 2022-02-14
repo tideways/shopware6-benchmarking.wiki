@@ -53,6 +53,21 @@ These are the configuration settings:
 | scenario.userSpawnRate | A benchmark does not begin with 100% of all concurrent threads running, instead the spawn rate defines in seconds at which time a new user will be created until the limit is arrived.
 | scenario.browsingGuestRatio | The percentage of users that are only browsing the shop and stay a guest user by not logging in or registering a new account. These guests often get served cached pages with great performance. The percentage of non guest users is assumed to either log into an existing user or register a new account based on the next config variable.
 | scenario.browsingAccountsNewRatio | Percentage of the non-guest users how register a new account during browsing. All other non-guest users are logging into an existing user from the benchmark profiles `users.csv` file.
+| scenario.checkoutGuestRatio | The percentage of users that are ordering and using a guest/anonymous checkout by not logging in or registering a new account.  The percentage of non guest users is assumed to either log into an existing user or register a new account based on the next config variable.
+| scenario.checkoutAccountsNewRatio | Percentage of the non-guest users how register a new account during checkout. All other non-guest users are logging into an existing user **before** browsing to checkout from the benchmark profiles `users.csv` file.
+| scenario.conversionRatio | Percentage of users that are checking out products during their visit of the shop. All non converting or cart abandoning users make up the ratio of browsing users.
+| scenario.cartAbandonmentRatio | Percentage of users that are putting products into their cart and then abandoning their cart during their visit of the shop. All non converting or cart abandoning users make up the ratio of browsing users.
+| scenario.filtererMinFilters | Minimum number of times the "Browsing and Filtering Category user type" selects a different filter on the category page.
+| scenario.filtererMaxFilters | Maximum number of times the "Browsing and Filtering Category user type" selects a different filter on the category page.
+| scenario.filtererVisitProductRatio | Percentage of times a filtering user clicks on a product on the resulting filtered page.
+| scenario.maxPaginationSurfing | Maximum depth of pages the "Browsing and Paginating user type" navigates into the pagination of a category.
+| shopware.version | Used in the PDF to highlight which version of Shopware this benchmark was run with.
+| shopware.phpVersion | PHP version used during benchmark on the Shop, used to highlight in PDF/HTML result.
+| tideways.apiToken | A Tideways API Access Token with the scopes "cli", "traces", "metrics". [See documenation how to create it](https://support.tideways.com/documentation/reference/api/authentication-scopes-rate-limiting.html).
+| tideways.project | Name of the Tideways project to access with the Access token, for example "demo/shopware" or "AcmeCompany/www.myshopware.com".
+| tideways.environment | Name of the Tideways environment that the benchmark is reporting data for.
+| tideways.apiKey | API Key of the Tideways project, used for generating callgraphs during the benchmark.
+| tideways.traceSampleRate | Rate of requests during the load test that should generate callgraphs. This number affects the overhead of the PHP performance significantly, so it is recommended to set this to 0 (0%),  1 (1%) or any other single digit percentage only.
 
 # Fixtures
 
