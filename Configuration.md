@@ -54,5 +54,6 @@ These are the configuration settings:
 | scenario.browsingGuestRatio | The percentage of users that are only browsing the shop and stay a guest user by not logging in or registering a new account. These guests often get served cached pages with great performance. The percentage of non guest users is assumed to either log into an existing user or register a new account based on the next config variable.
 | scenario.browsingAccountsNewRatio | Percentage of the non-guest users how register a new account during browsing. All other non-guest users are logging into an existing user from the benchmark profiles `users.csv` file.
 
+# Fixtures
 
 ## users.csv - Users to log into during benchmark
