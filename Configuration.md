@@ -39,7 +39,7 @@ A newly generated configuration file looks like this:
 }
 ```
 
-# All Settings
+# Scenario Settings
 
 These are the configuration settings:
 
@@ -61,8 +61,20 @@ These are the configuration settings:
 | scenario.filtererMaxFilters | Maximum number of times the "Browsing and Filtering Category user type" selects a different filter on the category page.
 | scenario.filtererVisitProductRatio | Percentage of times a filtering user clicks on a product on the resulting filtered page.
 | scenario.maxPaginationSurfing | Maximum depth of pages the "Browsing and Paginating user type" navigates into the pagination of a category.
+
+# Shopware Settings
+
+| Setting | Description |
+| -- | -- |
 | shopware.version | Used in the PDF to highlight which version of Shopware this benchmark was run with.
 | shopware.phpVersion | PHP version used during benchmark on the Shop, used to highlight in PDF/HTML result.
+
+# Tideways Settings
+
+See the [dedicated configuration page for detailed Tideways setup](https://github.com/tideways/shopware6-benchmarking/wiki/Configuration:-Tideways).
+
+| Setting | Description |
+| -- | -- |
 | tideways.apiToken | A Tideways API Access Token with the scopes "cli", "traces", "metrics". [See documenation how to create it](https://support.tideways.com/documentation/reference/api/authentication-scopes-rate-limiting.html).
 | tideways.project | Name of the Tideways project to access with the Access token, for example "demo/shopware" or "AcmeCompany/www.myshopware.com".
 | tideways.environment | Name of the Tideways environment that the benchmark is reporting data for.
