@@ -1,11 +1,11 @@
 Follow these steps to install `swbench` on your own machine, a continuous integration server, or a dedicated load-testing generation server.
 
-## Requirements
+# Requirements
 
 * PHP 8.1+ with at least the json, dom, zlib and curl extensions
 * Docker or Locust directly installed via pip (See executionMode configuration)
 
-## Steps
+# Steps
 
 1. Checkout this repository
 
