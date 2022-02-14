@@ -10,6 +10,8 @@ This will start a benchmark that will run (by default) for 60 minutes.
 
 On the first run, the command will recognize the fixture files are missing and it will download and process the store's sitemap.xml to retrieve product and category URLs.
 
+It is recommended to run sw-bench against a testing or staging system first and carefully configuring it to run against production. See last section about data created during a production run.
+
 > NOTE: Running benchmarks is essentially a DOS attack on your own infrastructure. You can take your site down running a benchmark with too much load. You should never run this against a competitors site, some countries might even consider this a felony under hacking laws.
 
 # Requirements for Shopware Stores
