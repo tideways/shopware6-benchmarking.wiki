@@ -1,0 +1,11 @@
+When you have setup and configured a benchmarking profile with the `init` command, you can then use it to run benchmarks against your Shopware store.
+
+The command is called `run` and requires the name of the benchmarking profile file specified with the `-c` flag:
+
+```
+php bin/sw-bench run -c myprofile.json
+```
+
+This will start a benchmark that will run (by default) for 60 minutes.
+
+On the first run, the command will recognize the fixture files are missing and it will download and process the store's sitemap.xml to retrieve product and category URLs.
