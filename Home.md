@@ -2,5 +2,5 @@ Welcome to the documentation of the SWBench (Shopware Benchmarking) project.
 
 - [Installation](Installation)
 - [Configuration](Configuration)
-  - [Execution Mode: Docker or Local](Configuration:-ExecutionMode)
-  - [Tideways](Configuration:-Tideways)
+  - [Execution Mode: Docker or Local](https://github.com/tideways/shopware6-benchmarking/wiki/Configuration:-ExecutionMode)
+  - [Tideways](https://github.com/tideways/shopware6-benchmarking/wiki/Configuration:-Tideways)
