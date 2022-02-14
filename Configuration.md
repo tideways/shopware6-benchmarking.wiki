@@ -39,6 +39,8 @@ A newly generated configuration file looks like this:
 }
 ```
 
+# All Settings
+
 These are the configuration settings:
 
 | Setting | Description |
