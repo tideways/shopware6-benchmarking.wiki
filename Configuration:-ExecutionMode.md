@@ -2,7 +2,7 @@ You can run locust in two different execution modes: docker or local. By default
 
 Recommendations:
 - On Linux based systems, run sw-bench in "local" mode
-- On Max/Windows systems, run sw-bench in "docker" mode
+- On Mac/Windows systems, run sw-bench in "docker" mode
 
 Change the execution mode:
 
